@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.7dca276c.css",
+    "main.js": "/static/js/main.5fbbdd10.js",
+    "static/media/Fierce&Beauty.png": "/static/media/Fierce&Beauty.09de9b5f15a2f887872c.png",
+    "static/media/Aboutimage.jpg": "/static/media/Aboutimage.aaf2dd983414cc7d88c4.jpg",
+    "static/media/RealworkStudio.png": "/static/media/RealworkStudio.daf44e2c3d46dcbf9a0c.png",
+    "static/media/FoodBuddy.png": "/static/media/FoodBuddy.3b5ce89510c0852d6fff.png",
+    "static/media/BrainTumor.png": "/static/media/BrainTumor.8e91487dca385afab29b.png",
+    "static/media/MdHasnainRaza_Resume.pdf": "/static/media/MdHasnainRaza_Resume.cc6ec79eb53354a878a8.pdf",
+    "static/media/profile.jpg": "/static/media/profile.53d6ee22edac0215b94f.jpg",
+    "static/media/WinePrediction.png": "/static/media/WinePrediction.e079a0256aefa7da41cd.png",
+    "index.html": "/index.html",
+    "main.7dca276c.css.map": "/static/css/main.7dca276c.css.map",
+    "main.5fbbdd10.js.map": "/static/js/main.5fbbdd10.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7dca276c.css",
+    "static/js/main.5fbbdd10.js"
+  ]
+}
