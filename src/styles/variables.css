@@ -1,0 +1,19 @@
+:root {
+  --color-primary: #0ea5e9;
+  --color-accent: #f59e0b;
+  --bg: #ffffff;
+  --bg-elev: #f6f7f9;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --shadow: 0 10px 30px rgba(2, 6, 23, 0.08);
+}
+
+html[data-theme="dark"] {
+  --bg: #0b1220;
+  --bg-elev: #11182a;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --border: #1f2937;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
