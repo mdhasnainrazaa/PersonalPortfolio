@@ -24,7 +24,7 @@ export const SKILLS = {
   Backend: ["Node.js", "Express", "REST"],
   Database: ["MongoDB", "PostgreSQL", "MySQL"],
   Tools: ["Git", "Jest", "Cypress", "Figma"],
-  Cloud: ["Render", "Firebase"]
+  Cloud: ["Render", "Firebase", "Netlify", "Vercel"]
 };
 // ...existing code...
 
